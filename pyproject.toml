@@ -1,0 +1,22 @@
+[build-system]
+requires = ["hatchling>=1.25.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "number-guess"
+version = "0.1.0"
+description = "A simple number guessing game with GUI and CLI modes"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "Mezu" }]
+license = { text = "MIT" }
+dependencies = [
+	"customtkinter>=5.0.0",
+]
+
+[project.scripts]
+number-guess = "number_guess.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+
