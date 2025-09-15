@@ -1,0 +1,7 @@
+# Project
+.venv
+__pycache__
+
+# System
+.DS_Store
+Thumbs.db
